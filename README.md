@@ -103,39 +103,36 @@ lab10_php_oop/
 
 ![Tampilan Halaman Web](foto/1a.jpg)
 
-### 2. Class Form
-Class `Form` menyimpan daftar field dan menghasilkan form HTML melalui `addField()` dan `displayForm()`. Tipe field yang didukung: text, password, textarea, select, radio, dan checkbox. Nilai yang dicetak di-escape agar aman dari XSS.
+### 2. Class Form dan Penggunaan Form
 
-![Class Form](screenshots/class-form.png)
+![Tampilan Halaman Web](foto/2.jpg)
 
-### 3. Penggunaan Form
-Object `Form` dibuat, field ditambahkan (nama, email, password, jenis kelamin, agama, hobi, alamat), lalu form ditampilkan di halaman. Semua jenis input diuji, termasuk checkbox yang dapat mengirim lebih dari satu nilai.
+![Tampilan Halaman Web](foto/2a.jpg)
 
-![Penggunaan Form](screenshots/penggunaan-form.png)
 
-### 4. Koneksi Database
-Class `Database` membaca konfigurasi dari `config.php` dan membuka koneksi MySQLi. Koneksi berhasil ditandai dengan pesan "Koneksi database berhasil". Operasi insert dan delete memakai prepared statement untuk mencegah SQL injection.
 
-![Koneksi Database](screenshots/koneksi-database.png)
+### 3. Koneksi Database
 
-### 5. Struktur Direktori
-Project dibagi menjadi `class/` (class library), `module/` (fitur per modul), `template/` (layout bersama), serta `index.php`, `config.php`, dan `.htaccess` di root.
+![Tampilan Halaman Web](foto/3.jpg)
 
-![Struktur Direktori](screenshots/struktur-direktori.png)
+![Tampilan Halaman Web](foto/3a.jpg)
 
-### 6. Template
-Template terdiri dari `header.php`, `sidebar.php`, dan `footer.php` yang membungkus konten setiap modul sehingga tampilan seragam di semua halaman.
+![Tampilan Halaman Web](foto/3s.jpg)
 
-![Template](screenshots/template.png)
 
-### 7. Routing
-`index.php` berfungsi sebagai front controller yang membaca path URL, mencocokkannya dengan whitelist route, lalu memuat modul yang sesuai. URL yang tidak terdaftar menampilkan halaman 404. `.htaccess` meneruskan URL bersih ke `index.php`.
+### 4. Struktur Direktori
 
-![Routing](screenshots/routing.png)
+![Tampilan Halaman Web](foto/4.jpg)
 
-### 8. Hasil Pengujian CRUD
-Seluruh operasi diuji: tambah data, tampil data, ubah data, dan hapus data, termasuk input berisi tanda kutip dan karakter khusus. Navigasi antar halaman serta route tidak valid (404) juga berjalan sesuai harapan.
 
-![Hasil Pengujian CRUD](screenshots/pengujian-crud.png)
 
-> Simpan screenshot di folder `screenshots/` dengan nama file seperti di atas.
+### 5. Template
+
+![Tampilan Halaman Web](foto/5.jpg)
+
+![Tampilan Halaman Web](foto/5a.jpg)
+
+### 6. Routing
+
+![Tampilan Halaman Web](foto/5s.jpg)
+
