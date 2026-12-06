@@ -95,6 +95,46 @@ lab10_php_oop/
 |---------|--------|
 | _(isi kendala yang dialami)_ | _(isi solusi yang dilakukan)_ |
 
-## Screenshot
+## Hasil Praktikum
 
-_Sertakan screenshot: class Mobil, class Form, penggunaan Form, koneksi Database, struktur direktori, template, routing, dan hasil pengujian CRUD._
+### 1. Class Mobil
+Class `Mobil` memiliki property `warna`, `merk`, dan `harga` dengan visibility `private`. Object dibuat dengan operator `new` dan perubahan data dilakukan lewat method `gantiWarna()`, sedangkan `tampilkanInfo()` menampilkan data. Dua object (`$mobilA` dan `$mobilB`) terbukti independen: mengubah warna satu object tidak memengaruhi object lainnya.
+
+![Class Mobil](screenshots/class-mobil.png)
+
+### 2. Class Form
+Class `Form` menyimpan daftar field dan menghasilkan form HTML melalui `addField()` dan `displayForm()`. Tipe field yang didukung: text, password, textarea, select, radio, dan checkbox. Nilai yang dicetak di-escape agar aman dari XSS.
+
+![Class Form](screenshots/class-form.png)
+
+### 3. Penggunaan Form
+Object `Form` dibuat, field ditambahkan (nama, email, password, jenis kelamin, agama, hobi, alamat), lalu form ditampilkan di halaman. Semua jenis input diuji, termasuk checkbox yang dapat mengirim lebih dari satu nilai.
+
+![Penggunaan Form](screenshots/penggunaan-form.png)
+
+### 4. Koneksi Database
+Class `Database` membaca konfigurasi dari `config.php` dan membuka koneksi MySQLi. Koneksi berhasil ditandai dengan pesan "Koneksi database berhasil". Operasi insert dan delete memakai prepared statement untuk mencegah SQL injection.
+
+![Koneksi Database](screenshots/koneksi-database.png)
+
+### 5. Struktur Direktori
+Project dibagi menjadi `class/` (class library), `module/` (fitur per modul), `template/` (layout bersama), serta `index.php`, `config.php`, dan `.htaccess` di root.
+
+![Struktur Direktori](screenshots/struktur-direktori.png)
+
+### 6. Template
+Template terdiri dari `header.php`, `sidebar.php`, dan `footer.php` yang membungkus konten setiap modul sehingga tampilan seragam di semua halaman.
+
+![Template](screenshots/template.png)
+
+### 7. Routing
+`index.php` berfungsi sebagai front controller yang membaca path URL, mencocokkannya dengan whitelist route, lalu memuat modul yang sesuai. URL yang tidak terdaftar menampilkan halaman 404. `.htaccess` meneruskan URL bersih ke `index.php`.
+
+![Routing](screenshots/routing.png)
+
+### 8. Hasil Pengujian CRUD
+Seluruh operasi diuji: tambah data, tampil data, ubah data, dan hapus data, termasuk input berisi tanda kutip dan karakter khusus. Navigasi antar halaman serta route tidak valid (404) juga berjalan sesuai harapan.
+
+![Hasil Pengujian CRUD](screenshots/pengujian-crud.png)
+
+> Simpan screenshot di folder `screenshots/` dengan nama file seperti di atas.
