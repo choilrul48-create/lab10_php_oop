@@ -98,9 +98,10 @@ lab10_php_oop/
 ## Hasil Praktikum
 
 ### 1. Class Mobil
-Class `Mobil` memiliki property `warna`, `merk`, dan `harga` dengan visibility `private`. Object dibuat dengan operator `new` dan perubahan data dilakukan lewat method `gantiWarna()`, sedangkan `tampilkanInfo()` menampilkan data. Dua object (`$mobilA` dan `$mobilB`) terbukti independen: mengubah warna satu object tidak memengaruhi object lainnya.
 
-![Class Mobil](screenshots/class-mobil.png)
+![Tampilan Halaman Web](foto/1.jpg)
+
+![Tampilan Halaman Web](foto/1a.jpg)
 
 ### 2. Class Form
 Class `Form` menyimpan daftar field dan menghasilkan form HTML melalui `addField()` dan `displayForm()`. Tipe field yang didukung: text, password, textarea, select, radio, dan checkbox. Nilai yang dicetak di-escape agar aman dari XSS.
