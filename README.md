@@ -89,11 +89,7 @@ lab10_php_oop/
 4. Uji input dengan tanda kutip dan karakter khusus.
 5. Buka `/lab10_php_oop/admin/rahasia` — harus menampilkan 404.
 
-## Kendala dan Solusi
 
-| Kendala | Solusi |
-|---------|--------|
-| _(isi kendala yang dialami)_ | _(isi solusi yang dilakukan)_ |
 
 ## Hasil Praktikum
 
